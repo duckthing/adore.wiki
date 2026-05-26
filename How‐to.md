@@ -80,9 +80,9 @@ local function scene(parent)
 		-- The local points, ordered like {x1, y1, x2, y2, ...}
 		{0, 0, 10, 0, 10, 10, 0, 10},
 		-- The final point should be equal to the first point
-		-- If not (as in this case), make `fill` equal to `true`
+		-- If not (as in this case), make `fill` true
 		true,
-		-- If this object will move, make `transform` to make the points move with the object
+		-- If this object will move, make `transform` true to make the points move with the object
 		true
 	)
 	--...
